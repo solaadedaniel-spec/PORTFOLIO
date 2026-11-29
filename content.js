@@ -19,18 +19,18 @@ const SITE = {
 
   /* ---------- INTRO (top of the page) ---------- */
   name: "Sola",
-  role: "Multidisciplinary art director",
+  role: "AI video editor and art director",
   welcome: "Welcome",
 
   // The big sentence at the top reads: name + statement + rotating word.
-  statement: "is a multidisciplinary art director shaping brands across",
+  statement: "is an AI video editor and art director shaping brands across",
   tagline: "Nothing much, just real good stuff.",
 
   // The last word of the big sentence rotates through these.
   rotatingWords: ["Design", "Advertising", "Fashion", "Photography"],
 
   // The filter buttons above your work.
-  disciplines: ["Art direction", "AI", "Design", "Motion graphics", "Advertising", "Photography"],
+  disciplines: ["AI", "Art direction", "Design", "Motion graphics", "Advertising", "Photography"],
 
   location: "Based in Nigeria",
   email: "solaadedaniel@gmail.com",
@@ -60,13 +60,15 @@ const SITE = {
   portrait: "",
 
   // Your bio. Each line in quotes becomes its own paragraph (3 or 4 is ideal).
-  // This is a draft in your voice. Rewrite it so it sounds exactly like you.
   bio: [
-    "I’m Sola. I art direct across design, advertising, fashion and photography, and I don’t believe those are separate things.",
+    "I’m Sola. I edit AI and generative video, and I art direct across design, advertising, fashion and photography. I don’t believe those are separate things.",
     "Every project starts the same way: find the feeling first, then build everything around it. The type, the light, the styling, the cut.",
     "I like work that is simple on the surface and obsessed over underneath.",
     "Nothing much, just real good stuff."
   ],
+
+  // Featured films shown above the filters. Use the exact titles from the work list below.
+  reel: ["Don’t Hang Up", "To Love Is To Die", "Casalink, Overview Explainer"],
 
   /* ---------- SELECTED WORK ----------
      Each project is a tile in the grid. Clicking it opens its own page.
@@ -92,6 +94,69 @@ const SITE = {
 
      Add a project by copying a whole { ... }, block. Delete one the same way. */
   work: [
+
+    {
+      title: "Don’t Hang Up",
+      discipline: "AI",
+      image: "https://i.ytimg.com/vi/n7QcQwitiE0/maxresdefault.jpg",
+      headline: "Don’t Hang Up.",
+      description: "A 30-second short film made with AI, directed by me.",
+      role: "Director",
+      media: ["https://youtu.be/n7QcQwitiE0"]
+    },
+    {
+      title: "To Love Is To Die",
+      discipline: "AI",
+      image: "https://i.ytimg.com/vi/HUwlKbKBORs/maxresdefault.jpg",
+      headline: "To Love Is To Die.",
+      description: "A 45-second short film made with AI. Written by Kay Ugwuzor, directed by me.",
+      role: "Director",
+      media: ["https://youtu.be/HUwlKbKBORs"]
+    },
+    {
+      title: "Casalink, Overview Explainer",
+      discipline: "Motion graphics",
+      image: "https://i.ytimg.com/vi/vMduGRTuWLw/maxresdefault.jpg",
+      headline: "Meet Casalink.",
+      description: "An animated overview explainer for Casalink, a SaaS platform, showing what the product does and who it is for.",
+      role: "Motion designer",
+      media: ["https://youtu.be/vMduGRTuWLw"]
+    },
+    {
+      title: "Baru, Age of Bronze",
+      discipline: ["Art direction", "AI"],
+      image: "images/baru/matriarch.jpg",
+      headline: "A world where bronze rules all.",
+      description: "Baru is a conceptual world I built from scratch: its people, its armour, its rituals and its rulers, all forged in bronze.",
+      role: "Creator and art director",
+      media: [
+        "https://youtu.be/A4w8fdO0Ly8",
+        "https://youtu.be/vQe8UAiq6A4",
+        "https://youtu.be/JgaHpFG1LNs",
+        "images/baru/matriarch.jpg",
+        "images/baru/mask.jpg",
+        "images/baru/warrior.jpg",
+        "images/baru/tunic.jpg"
+      ]
+    },
+    {
+      title: "Heroes",
+      discipline: ["Art direction", "AI"],
+      image: "images/heroes/dembe.jpg",
+      headline: "What if our heroes wore our heritage?",
+      description: "A conceptual series reimagining eight superheroes through Nigerian dress, craft and myth: The Night, The Sky, The Forger, Aqua, Amaka, Dembe, Ifa and the Panther.",
+      role: "Creator and art director",
+      media: [
+        "images/heroes/dembe.jpg",
+        "images/heroes/the-night.jpg",
+        "images/heroes/the-sky.jpg",
+        "images/heroes/the-forger.jpg",
+        "images/heroes/aqua.jpg",
+        "images/heroes/amaka.jpg",
+        "images/heroes/ifa.jpg",
+        "images/heroes/the-panther.jpg"
+      ]
+    },
     {
       title: "TVS, 5 Million Customers",
       discipline: ["Advertising", "Art direction", "AI"],
@@ -108,25 +173,8 @@ const SITE = {
       ]
     },
     {
-      title: "Glo, Key Visuals (Proposal)",
-      discipline: ["Advertising", "Art direction"],
-      image: "images/glo/orchestra-1.jpg",
-      headline: "Data is yours to command.",
-      description: "Proposed key visuals for Glo’s Unlimited data offer. A Glo Beyond series casts people as conductors of their own data, followed by a Never Settle for Less series that blasts big 3D headlines through the dreams, streams and finishes of everyday life, plus a Festival of Joy promo.",
-      role: "Art director (proposal)",
-      media: [
-        "images/glo/orchestra-1.jpg",
-        "images/glo/orchestra-2.jpg",
-        "images/glo/reach-out.jpg",
-        "images/glo/more-dreams.jpg",
-        "images/glo/if-its-worth.jpg",
-        "images/glo/festival-of-joy.jpg",
-        "images/glo/no-dream-99.jpg"
-      ]
-    },
-    {
       title: "Chupa Chups Jellies",
-      discipline: ["Advertising", "Art direction"],
+      discipline: "Advertising",
       image: "videos/chupa-chups/jellies-tvc.jpg",
       video: "videos/chupa-chups/jellies-tvc.mp4",
       headline: "Forever fun, now in jellies.",
@@ -177,15 +225,6 @@ const SITE = {
       ]
     },
     {
-      title: "Casalink, Overview Explainer",
-      discipline: "Motion graphics",
-      image: "https://i.ytimg.com/vi/vMduGRTuWLw/maxresdefault.jpg",
-      headline: "Meet Casalink.",
-      description: "An animated overview explainer for Casalink, a SaaS platform, showing what the product does and who it is for.",
-      role: "Motion designer",
-      media: ["https://youtu.be/vMduGRTuWLw"]
-    },
-    {
       title: "Delana Reigns, Issue 01",
       discipline: "Photography",
       image: "images/delana/camp1.jpg",
@@ -228,59 +267,6 @@ const SITE = {
       ]
     },
     {
-      title: "Baru, Age of Bronze",
-      discipline: ["Art direction", "AI"],
-      image: "images/baru/matriarch.jpg",
-      headline: "A world where bronze rules all.",
-      description: "Baru is a conceptual world I built from scratch: its people, its armour, its rituals and its rulers, all forged in bronze.",
-      role: "Creator and art director",
-      media: [
-        "https://youtu.be/A4w8fdO0Ly8",
-        "https://youtu.be/vQe8UAiq6A4",
-        "https://youtu.be/JgaHpFG1LNs",
-        "images/baru/matriarch.jpg",
-        "images/baru/mask.jpg",
-        "images/baru/warrior.jpg",
-        "images/baru/tunic.jpg"
-      ]
-    },
-    {
-      title: "Heroes",
-      discipline: ["Art direction", "AI"],
-      image: "images/heroes/dembe.jpg",
-      headline: "What if our heroes wore our heritage?",
-      description: "A conceptual series reimagining eight superheroes through Nigerian dress, craft and myth: The Night, The Sky, The Forger, Aqua, Amaka, Dembe, Ifa and the Panther.",
-      role: "Creator and art director",
-      media: [
-        "images/heroes/dembe.jpg",
-        "images/heroes/the-night.jpg",
-        "images/heroes/the-sky.jpg",
-        "images/heroes/the-forger.jpg",
-        "images/heroes/aqua.jpg",
-        "images/heroes/amaka.jpg",
-        "images/heroes/ifa.jpg",
-        "images/heroes/the-panther.jpg"
-      ]
-    },
-    {
-      title: "Don’t Hang Up",
-      discipline: "AI",
-      image: "https://i.ytimg.com/vi/n7QcQwitiE0/maxresdefault.jpg",
-      headline: "Don’t Hang Up.",
-      description: "A 30-second short film made with AI, directed by me.",
-      role: "Director",
-      media: ["https://youtu.be/n7QcQwitiE0"]
-    },
-    {
-      title: "To Love Is To Die",
-      discipline: "AI",
-      image: "https://i.ytimg.com/vi/HUwlKbKBORs/maxresdefault.jpg",
-      headline: "To Love Is To Die.",
-      description: "A 45-second short film made with AI. Written by Kay Ugwuzor, directed by me.",
-      role: "Director",
-      media: ["https://youtu.be/HUwlKbKBORs"]
-    },
-    {
       title: "9–5",
       discipline: "Photography",
       image: "images/9-5/9-5-01.jpg",
@@ -295,38 +281,6 @@ const SITE = {
         "images/9-5/9-5-04.jpg",
         "images/9-5/9-5-05.jpg",
         "images/9-5/9-5-06.jpg"
-      ]
-    },
-    {
-      title: "Golden Penny Food Fest 2026 (Proposal)",
-      discipline: "Art direction",
-      image: "images/golden-penny/foodfest-poster.jpg",
-      headline: "A louder, hungrier look for Food Fest.",
-      description: "Proposed work: a new masthead and visual identity pitched for Golden Penny Food Fest 2026 in Victoria Island, Lagos, shown across posters, web banners, the event gazebo, parasols and wristbands.",
-      role: "Art director (proposal)",
-      objective: "Create a new expressive masthead and visual direction for the upcoming Food Fest.",
-      direction: "Using colour as the basis to excite the audience and build anticipation for the day.",
-      media: [
-        "images/golden-penny/foodfest-masthead.jpg",
-        "images/golden-penny/foodfest-poster.jpg",
-        "images/golden-penny/foodfest-gazebo.jpg",
-        "images/golden-penny/foodfest-banner.jpg",
-        "images/golden-penny/foodfest-wristband.jpg",
-        "images/golden-penny/foodfest-parasol.jpg"
-      ]
-    },
-    {
-      title: "Cowbell (Proposal)",
-      discipline: "Art direction",
-      image: "images/cowbell/poster.jpg",
-      headline: "Greatness in progress. Watch them shine.",
-      description: "Proposed work: a campaign pitched for Cowbell milk, shown across a poster, a BRT bus wrap, a street billboard and an in-store shelf unit.",
-      role: "Art director (proposal)",
-      media: [
-        "images/cowbell/poster.jpg",
-        "images/cowbell/billboard.jpg",
-        "images/cowbell/brt.jpg",
-        "images/cowbell/shelf.jpg"
       ]
     },
     {
@@ -363,21 +317,6 @@ const SITE = {
         "images/the-place/workers-day-blessing.jpg",
         "images/the-place/workers-day-emeka.jpg",
         "images/the-place/workers-day-tinuke.jpg"
-      ]
-    },
-    {
-      title: "Golden Penny Penne (Proposal)",
-      discipline: ["Advertising", "Art direction"],
-      image: "images/golden-penny/penne-reveal-banner.jpg",
-      headline: "Giving you another reason to love.",
-      description: "Proposed launch campaign for Golden Penny Penne pasta. A teaser series dressed Lagos’ landmark statues behind red curtains, “Another reason to celebrate / to feel liberated / to feel welcome is coming soon”, before the reveal: Giving you another reason to love, on digital and a roadside die-cut.",
-      role: "Art director (proposal)",
-      media: [
-        "images/golden-penny/penne-reveal-banner.jpg",
-        "images/golden-penny/penne-teaser-celebrate.jpg",
-        "images/golden-penny/penne-teaser-liberated.jpg",
-        "images/golden-penny/penne-teaser-welcome.jpg",
-        "images/golden-penny/penne-reveal-diecut.jpg"
       ]
     },
     {
@@ -523,7 +462,71 @@ const SITE = {
         "https://youtu.be/bIruIh3F5Yg",
         "https://youtu.be/772g1Bhk5oo"
       ]
-    }
+    },
+    {
+      title: "Glo, Key Visuals (Proposal)",
+      discipline: ["Advertising", "Art direction"],
+      image: "images/glo/orchestra-1.jpg",
+      headline: "Data is yours to command.",
+      description: "Proposed key visuals for Glo’s Unlimited data offer. A Glo Beyond series casts people as conductors of their own data, followed by a Never Settle for Less series that blasts big 3D headlines through the dreams, streams and finishes of everyday life, plus a Festival of Joy promo.",
+      role: "Art director (proposal)",
+      media: [
+        "images/glo/orchestra-1.jpg",
+        "images/glo/orchestra-2.jpg",
+        "images/glo/reach-out.jpg",
+        "images/glo/more-dreams.jpg",
+        "images/glo/if-its-worth.jpg",
+        "images/glo/festival-of-joy.jpg",
+        "images/glo/no-dream-99.jpg"
+      ]
+    },
+    {
+      title: "Golden Penny Food Fest 2026 (Proposal)",
+      discipline: "Art direction",
+      image: "images/golden-penny/foodfest-poster.jpg",
+      headline: "A louder, hungrier look for Food Fest.",
+      description: "Proposed work: a new masthead and visual identity pitched for Golden Penny Food Fest 2026 in Victoria Island, Lagos, shown across posters, web banners, the event gazebo, parasols and wristbands.",
+      role: "Art director (proposal)",
+      objective: "Create a new expressive masthead and visual direction for the upcoming Food Fest.",
+      direction: "Using colour as the basis to excite the audience and build anticipation for the day.",
+      media: [
+        "images/golden-penny/foodfest-masthead.jpg",
+        "images/golden-penny/foodfest-poster.jpg",
+        "images/golden-penny/foodfest-gazebo.jpg",
+        "images/golden-penny/foodfest-banner.jpg",
+        "images/golden-penny/foodfest-wristband.jpg",
+        "images/golden-penny/foodfest-parasol.jpg"
+      ]
+    },
+    {
+      title: "Cowbell (Proposal)",
+      discipline: "Art direction",
+      image: "images/cowbell/poster.jpg",
+      headline: "Greatness in progress. Watch them shine.",
+      description: "Proposed work: a campaign pitched for Cowbell milk, shown across a poster, a BRT bus wrap, a street billboard and an in-store shelf unit.",
+      role: "Art director (proposal)",
+      media: [
+        "images/cowbell/poster.jpg",
+        "images/cowbell/billboard.jpg",
+        "images/cowbell/brt.jpg",
+        "images/cowbell/shelf.jpg"
+      ]
+    },
+    {
+      title: "Golden Penny Penne (Proposal)",
+      discipline: ["Advertising", "Art direction"],
+      image: "images/golden-penny/penne-reveal-banner.jpg",
+      headline: "Giving you another reason to love.",
+      description: "Proposed launch campaign for Golden Penny Penne pasta. A teaser series dressed Lagos’ landmark statues behind red curtains, “Another reason to celebrate / to feel liberated / to feel welcome is coming soon”, before the reveal: Giving you another reason to love, on digital and a roadside die-cut.",
+      role: "Art director (proposal)",
+      media: [
+        "images/golden-penny/penne-reveal-banner.jpg",
+        "images/golden-penny/penne-teaser-celebrate.jpg",
+        "images/golden-penny/penne-teaser-liberated.jpg",
+        "images/golden-penny/penne-teaser-welcome.jpg",
+        "images/golden-penny/penne-reveal-diecut.jpg"
+      ]
+    },
   ],
   /* ---------- SERVICES ---------- */
   services: [

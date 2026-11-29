@@ -247,6 +247,43 @@
     void grid.offsetWidth;
     grid.classList.add("is-shown");
   }
+  /* ---------- Reel: featured films above the filters ---------- */
+  const reelItems = (SITE.reel || [])
+    .map((t) => SITE.work.find((x) => x.title === t))
+    .filter((item) => item && item.media && item.media.some((m) => embedUrl(m)));
+  if (reelItems.length) {
+    const reel = document.createElement("div");
+    reel.className = "reel";
+    const label = document.createElement("p");
+    label.className = "reel__label";
+    label.textContent = "Featured films";
+    reel.appendChild(label);
+    const row = document.createElement("div");
+    row.className = "reel__row";
+    reelItems.forEach((item) => {
+      const card = document.createElement("figure");
+      card.className = "reel__card";
+      const frame = document.createElement("div");
+      frame.className = "reel__frame";
+      const iframe = document.createElement("iframe");
+      iframe.src = embedUrl(item.media.find((m) => embedUrl(m)));
+      iframe.title = item.title;
+      iframe.loading = "lazy";
+      iframe.allow = "picture-in-picture; encrypted-media";
+      iframe.allowFullscreen = true;
+      frame.appendChild(iframe);
+      const cap = document.createElement("figcaption");
+      const link = document.createElement("a");
+      link.href = "#/" + item.slug;
+      link.textContent = item.title;
+      cap.appendChild(link);
+      card.append(frame, cap);
+      row.appendChild(card);
+    });
+    reel.appendChild(row);
+    filters.parentNode.insertBefore(reel, filters);
+  }
+
   renderWork("All");
 
   /* ---------- About ---------- */
