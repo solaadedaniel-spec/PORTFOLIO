@@ -285,7 +285,7 @@ const SITE = {
       image: "images/delana/fall-black-friday/cover.jpg",
       headline: "Fall Black Friday.",
       description: "Fall Black Friday campaign for Delana Reigns.",
-      role: "Photographer and editor",
+      role: "Co-creative director and editor",
       media: [
         "images/delana/fall-black-friday/cover.jpg",
         "images/delana/fall-black-friday/sky2.jpg",
