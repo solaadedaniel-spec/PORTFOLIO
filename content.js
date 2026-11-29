@@ -68,7 +68,7 @@ const SITE = {
   ],
 
   // Featured films shown above the filters. Use the exact titles from the work list below.
-  reel: ["Don’t Hang Up", "To Love Is To Die", "Casalink, Overview Explainer"],
+  reel: ["Don’t Hang Up", "To Love Is To Die", "Baru, Age of Bronze", "TVS, 5 Million Customers"],
 
   /* ---------- SELECTED WORK ----------
      Each project is a tile in the grid. Clicking it opens its own page.
