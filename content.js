@@ -99,7 +99,7 @@ const SITE = {
       title: "Small Man, Trailer",
       discipline: "AI",
       image: "https://i.ytimg.com/vi/MYxFih0HgW8/hqdefault.jpg",
-      headline: "Think you’re big? Look again. You’re a doll.",
+      headline: "Is he redeemable?",
       description: "A trailer for my upcoming short film, my take on Jay-Z’s 4:44. The man in it thinks he’s big, but ultimately he’s small: a doll. I wrote the script and created it.",
       role: "Script writer and creator",
       media: ["https://youtu.be/MYxFih0HgW8"]
