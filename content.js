@@ -99,8 +99,8 @@ const SITE = {
       title: "Small Man, Trailer",
       discipline: "AI",
       image: "https://i.ytimg.com/vi/MYxFih0HgW8/hqdefault.jpg",
-      headline: "Is a small man redeemable?",
-      description: "An AI-made trailer that interprets Jay-Z’s 4:44 and asks whether the man at its centre can be redeemed. Script and creation by me.",
+      headline: "Can a man this small still be redeemed?",
+      description: "A trailer for my upcoming short film, my take on Jay-Z’s 4:44. I wrote the script and created it. Is he really redeemable? Watch and tell me what you think.",
       role: "Script writer and creator",
       media: ["https://youtu.be/MYxFih0HgW8"]
     },
