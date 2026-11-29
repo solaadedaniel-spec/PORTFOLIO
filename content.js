@@ -61,7 +61,7 @@ const SITE = {
 
   // Your bio. Each line in quotes becomes its own paragraph (3 or 4 is ideal).
   bio: [
-    "I’m Sola. I edit AI and generative video, and I art direct across design, advertising, fashion and photography. I don’t believe those are separate things.",
+    "I’m Sola. I direct AI video, from script and look to final edit. My time as an agency art director built my taste and craft, and that translates straight into generative work: knowing what to keep, what to cut, and when a frame is right. I don’t believe design, advertising, fashion and photography are separate things.",
     "Every project starts the same way: find the feeling first, then build everything around it. The type, the light, the styling, the cut.",
     "I like work that is simple on the surface and obsessed over underneath.",
     "Nothing much, just real good stuff."
