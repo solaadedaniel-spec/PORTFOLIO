@@ -123,31 +123,40 @@ const SITE = {
       media: ["https://youtu.be/HUwlKbKBORs"]
     },
     {
-      title: "Casalink, Manage Explainer",
-      discipline: "Motion graphics",
-      image: "https://i.ytimg.com/vi/B0-H0ixV1gk/maxresdefault.jpg",
-      headline: "How Casalink helps you manage.",
-      description: "An animated explainer for Casalink, a SaaS platform, showing how the product helps teams manage their work.",
-      role: "Motion designer",
-      media: ["https://youtu.be/B0-H0ixV1gk"]
-    },
-    {
-      title: "Casalink, Operate Explainer",
-      discipline: "Motion graphics",
-      image: "https://i.ytimg.com/vi/LSz7gBBiQNU/maxresdefault.jpg",
-      headline: "How Casalink operates.",
-      description: "An animated explainer for Casalink, a SaaS platform, showing how the product works day to day.",
-      role: "Motion designer",
-      media: ["https://youtu.be/LSz7gBBiQNU"]
-    },
-    {
-      title: "Casalink, Overview Explainer",
+      title: "Casalink",
       discipline: "Motion graphics",
       image: "https://i.ytimg.com/vi/vMduGRTuWLw/maxresdefault.jpg",
-      headline: "Meet Casalink.",
-      description: "An animated overview explainer for Casalink, a SaaS platform, showing what the product does and who it is for.",
-      role: "Motion designer",
-      media: ["https://youtu.be/vMduGRTuWLw"]
+      headline: "Explainers for Casalink.",
+      description: "Animated explainer films for Casalink, a SaaS platform: an overview, how the product operates, and how teams manage their work.",
+      projects: [
+        {
+          title: "Overview Explainer",
+          discipline: "Motion graphics",
+          image: "https://i.ytimg.com/vi/vMduGRTuWLw/maxresdefault.jpg",
+          headline: "Meet Casalink.",
+          description: "An animated overview explainer for Casalink, a SaaS platform, showing what the product does and who it is for.",
+          role: "Motion designer",
+          media: ["https://youtu.be/vMduGRTuWLw"]
+        },
+        {
+          title: "Operate Explainer",
+          discipline: "Motion graphics",
+          image: "https://i.ytimg.com/vi/LSz7gBBiQNU/maxresdefault.jpg",
+          headline: "How Casalink operates.",
+          description: "An animated explainer for Casalink, a SaaS platform, showing how the product works day to day.",
+          role: "Motion designer",
+          media: ["https://youtu.be/LSz7gBBiQNU"]
+        },
+        {
+          title: "Manage Explainer",
+          discipline: "Motion graphics",
+          image: "https://i.ytimg.com/vi/B0-H0ixV1gk/maxresdefault.jpg",
+          headline: "How Casalink helps you manage.",
+          description: "An animated explainer for Casalink, a SaaS platform, showing how the product helps teams manage their work.",
+          role: "Motion designer",
+          media: ["https://youtu.be/B0-H0ixV1gk"]
+        }
+      ]
     },
     {
       title: "Baru, Age of Bronze",
@@ -252,60 +261,69 @@ const SITE = {
       ]
     },
     {
-      title: "Delana Reigns, Issue 01",
-      discipline: "Photography",
-      image: "images/delana/camp1.jpg",
-      headline: "Denim & Leather. Issue 01 for Delana Reigns.",
-      description: "Campaign and lookbook for the Delana Reigns Issue 01 drop: cross-panel leather polos and wide-leg denim, shot against hard black and white walls. Plus the poster for the Delana pop-up in Lekki.",
-      role: "Photographer and editor (campaign), art director (pop-up poster)",
-      objective: "Show the clothing naturally: simple and raw, worn rather than displayed, with the focus on details and texture instead of clean product shots.",
-      direction: "Hard light against raw black and red-taped walls, then bright daylight on rough white plaster and concrete. Tight crops pull the eye to the stitching, the croc-embossed leather and the weight of the denim, while loose, everyday poses keep the pieces feeling lived-in.",
-      media: [
-        "images/delana/sep.jpg",
-        "images/delana/camp1.jpg",
-        "images/delana/camp-2.jpg",
-        "images/delana/black-look.jpg",
-        "images/delana/flat-lay.jpg",
-        "images/delana/red-top-ffront-web.jpg",
-        "images/delana/red-top-backweb.jpg",
-        "images/delana/red-bottom-front-web.jpg",
-        "images/delana/red-bottom-web.jpg",
-        "images/delana/white-red-look.jpg",
-        "images/delana/white-top-front-web.jpg",
-        "images/delana/white-top-web.jpg",
-        "images/delana/white-bottom-web.jpg",
-        "images/delana/cross-shoot-july-1cross-shoot-july-2-2.jpg",
-        "images/delana/cross-shoot-july-1cross-shoot-july-2-3.jpg",
-        "images/delana/pop-up-poster.jpg"
-      ]
-    },
-    {
-      title: "Delana Reigns, Fall Black Friday",
+      title: "Delana Reigns",
       discipline: "Photography",
       image: "images/delana/fall-black-friday/cover.jpg",
-      headline: "Fall Black Friday.",
-      description: "Fall Black Friday campaign for Delana Reigns.",
-      role: "Co-creative director and editor",
-      media: [
-        "images/delana/fall-black-friday/cover.jpg",
-        "images/delana/fall-black-friday/sky2.jpg",
-        "images/delana/fall-black-friday/03.jpg",
-        "images/delana/fall-black-friday/04.jpg",
-        "images/delana/fall-black-friday/05.jpg"
-      ]
-    },
-    {
-      title: "Delana Cross Cheetah, 2025",
-      discipline: "Photography",
-      image: "images/delana/cheetah-standing.jpg",
-      headline: "Cross Cheetah. Out in the wild.",
-      description: "Campaign for the Delana Cross Cheetah Print piece, made in house by the Delana team and shot outdoors in tall grass.",
-      role: "Photographer and editor",
-      objective: "Show the clothing naturally: simple and raw, worn rather than displayed, with the focus on details and texture instead of clean product shots.",
-      direction: "Taken out of the studio and into tall grass under full midday sun. No set, no styling props, just natural light, skin and greenery, so the cheetah print and the texture of the fabric speak for themselves.",
-      media: [
-        "images/delana/cheetah-standing.jpg",
-        "images/delana/cheetah-crouch.jpg"
+      headline: "Delana Reigns.",
+      description: "Campaigns and lookbooks for Delana Reigns: Issue 01, Cross Cheetah, 2025, and Fall Black Friday.",
+      projects: [
+        {
+          title: "Issue 01",
+          discipline: "Photography",
+          image: "images/delana/camp1.jpg",
+          headline: "Denim & Leather. Issue 01 for Delana Reigns.",
+          description: "Campaign and lookbook for the Delana Reigns Issue 01 drop: cross-panel leather polos and wide-leg denim, shot against hard black and white walls. Plus the poster for the Delana pop-up in Lekki.",
+          role: "Photographer and editor (campaign), art director (pop-up poster)",
+          objective: "Show the clothing naturally: simple and raw, worn rather than displayed, with the focus on details and texture instead of clean product shots.",
+          direction: "Hard light against raw black and red-taped walls, then bright daylight on rough white plaster and concrete. Tight crops pull the eye to the stitching, the croc-embossed leather and the weight of the denim, while loose, everyday poses keep the pieces feeling lived-in.",
+          media: [
+            "images/delana/sep.jpg",
+            "images/delana/camp1.jpg",
+            "images/delana/camp-2.jpg",
+            "images/delana/black-look.jpg",
+            "images/delana/flat-lay.jpg",
+            "images/delana/red-top-ffront-web.jpg",
+            "images/delana/red-top-backweb.jpg",
+            "images/delana/red-bottom-front-web.jpg",
+            "images/delana/red-bottom-web.jpg",
+            "images/delana/white-red-look.jpg",
+            "images/delana/white-top-front-web.jpg",
+            "images/delana/white-top-web.jpg",
+            "images/delana/white-bottom-web.jpg",
+            "images/delana/cross-shoot-july-1cross-shoot-july-2-2.jpg",
+            "images/delana/cross-shoot-july-1cross-shoot-july-2-3.jpg",
+            "images/delana/pop-up-poster.jpg"
+          ]
+        },
+        {
+          title: "Cross Cheetah, 2025",
+          discipline: "Photography",
+          image: "images/delana/cheetah-standing.jpg",
+          headline: "Cross Cheetah. Out in the wild.",
+          description: "Campaign for the Delana Cross Cheetah Print piece, made in house by the Delana team and shot outdoors in tall grass.",
+          role: "Photographer and editor",
+          objective: "Show the clothing naturally: simple and raw, worn rather than displayed, with the focus on details and texture instead of clean product shots.",
+          direction: "Taken out of the studio and into tall grass under full midday sun. No set, no styling props, just natural light, skin and greenery, so the cheetah print and the texture of the fabric speak for themselves.",
+          media: [
+            "images/delana/cheetah-standing.jpg",
+            "images/delana/cheetah-crouch.jpg"
+          ]
+        },
+        {
+          title: "Fall Black Friday",
+          discipline: "Photography",
+          image: "images/delana/fall-black-friday/cover.jpg",
+          headline: "Fall Black Friday.",
+          description: "Fall Black Friday campaign for Delana Reigns.",
+          role: "Co-creative director and editor",
+          media: [
+            "images/delana/fall-black-friday/cover.jpg",
+            "images/delana/fall-black-friday/sky2.jpg",
+            "images/delana/fall-black-friday/03.jpg",
+            "images/delana/fall-black-friday/04.jpg",
+            "images/delana/fall-black-friday/05.jpg"
+          ]
+        }
       ]
     },
     {
@@ -362,54 +380,63 @@ const SITE = {
       ]
     },
     {
-      title: "Golden Penny Semovita Soupfest 4.0",
-      discipline: ["Advertising", "Art direction"],
-      image: "images/golden-penny/soupfest-kv-group.jpg",
-      headline: "Come and taste heritage.",
-      description: "Key visuals for the Golden Penny Semovita Soup Festival 4.0 at Liberty Stadium, Ibadan, rolled out across posters, event banners and feather flags.",
-      role: "Art director",
-      media: [
-        "images/golden-penny/soupfest-kv-group.jpg",
-        "images/golden-penny/soupfest-kv-1.jpg",
-        "images/golden-penny/soupfest-kv-2.jpg",
-        "images/golden-penny/soupfest-event-banner.jpg",
-        "images/golden-penny/soupfest-feather-flags.jpg"
-      ]
-    },
-    {
-      title: "Golden Penny Semovita",
-      discipline: ["Advertising", "Art direction"],
-      image: "videos/golden-penny/semovita.jpg",
-      video: "videos/golden-penny/semovita.mp4",
-      headline: "One product. Many possibilities.",
-      description: "Motion piece for Golden Penny Semovita, setting one pack against a spread of everyday meals.",
-      role: "Art director and motion designer",
-      objective: "Reinforce Golden Penny Semo as a flexible staple suitable across multiple meals and households.",
-      insight: "Versatility increases everyday relevance and long-term brand recall.",
-      direction: "Visual storytelling showcased multiple serving possibilities while keeping strong product dominance and appetite appeal.",
-      concept: "One product. Many possibilities: a dependable foundation across diverse cultural contexts.",
-      media: ["videos/golden-penny/semovita.mp4"]
-    },
-    {
       title: "Golden Penny",
       discipline: ["Advertising", "Art direction"],
       image: "images/golden-penny/eid-fasts-to-feasts.jpg",
-      video: "videos/golden-penny/pasta-squeezeback.mp4",
       headline: "Everyday staples, made worth sharing.",
-      description: "Brand communication across the Golden Penny range: an Independence Day post, Eid el-Fitr posts, a Valentine’s Semovita post, broadcast squeezebacks for Golden Penny pasta and food-cart branding for Amaizing Day Cereal and a below-the-line kit of Christmas booths, a food truck, chef jackets and kitchen kiosks.",
-      role: "Art director and motion designer",
-      objective: "Build strong visual consistency across executions while adapting the message to each product category and campaign.",
-      direction: "Working within established brand guidelines, elevating product storytelling through culturally relevant messaging, real pain points and appetite appeal, balancing commercial clarity with visual engagement.",
-      media: [
-        "images/golden-penny/independence-day.jpg",
-        "images/golden-penny/eid-fasts-to-feasts.jpg",
-        "videos/golden-penny/pasta-squeezeback.mp4",
-        "videos/golden-penny/pasta-squeezeback-short.mp4",
-        "images/golden-penny/eid-reason-to-share.jpg",
-        "images/golden-penny/valentine-semovita.jpg",
-        "images/golden-penny/foodcart-front.jpg",
-        "images/golden-penny/foodcart-side.jpg",
-        "images/golden-penny/btl-christmas-kitchen.jpg"
+      description: "Campaigns, key visuals and motion across the Golden Penny range.",
+      projects: [
+        {
+          title: "Soupfest 4.0",
+          discipline: ["Advertising", "Art direction"],
+          image: "images/golden-penny/soupfest-kv-group.jpg",
+          headline: "Come and taste heritage.",
+          description: "Key visuals for the Golden Penny Semovita Soup Festival 4.0 at Liberty Stadium, Ibadan, rolled out across posters, event banners and feather flags.",
+          role: "Art director",
+          media: [
+            "images/golden-penny/soupfest-kv-group.jpg",
+            "images/golden-penny/soupfest-kv-1.jpg",
+            "images/golden-penny/soupfest-kv-2.jpg",
+            "images/golden-penny/soupfest-event-banner.jpg",
+            "images/golden-penny/soupfest-feather-flags.jpg"
+          ]
+        },
+        {
+          title: "Semovita",
+          discipline: ["Advertising", "Art direction"],
+          image: "videos/golden-penny/semovita.jpg",
+          video: "videos/golden-penny/semovita.mp4",
+          headline: "One product. Many possibilities.",
+          description: "Motion piece for Golden Penny Semovita, setting one pack against a spread of everyday meals.",
+          role: "Art director and motion designer",
+          objective: "Reinforce Golden Penny Semo as a flexible staple suitable across multiple meals and households.",
+          insight: "Versatility increases everyday relevance and long-term brand recall.",
+          direction: "Visual storytelling showcased multiple serving possibilities while keeping strong product dominance and appetite appeal.",
+          concept: "One product. Many possibilities: a dependable foundation across diverse cultural contexts.",
+          media: ["videos/golden-penny/semovita.mp4"]
+        },
+        {
+          title: "Brand communication",
+          discipline: ["Advertising", "Art direction"],
+          image: "images/golden-penny/eid-fasts-to-feasts.jpg",
+          video: "videos/golden-penny/pasta-squeezeback.mp4",
+          headline: "Everyday staples, made worth sharing.",
+          description: "Brand communication across the Golden Penny range: an Independence Day post, Eid el-Fitr posts, a Valentine’s Semovita post, broadcast squeezebacks for Golden Penny pasta and food-cart branding for Amaizing Day Cereal and a below-the-line kit of Christmas booths, a food truck, chef jackets and kitchen kiosks.",
+          role: "Art director and motion designer",
+          objective: "Build strong visual consistency across executions while adapting the message to each product category and campaign.",
+          direction: "Working within established brand guidelines, elevating product storytelling through culturally relevant messaging, real pain points and appetite appeal, balancing commercial clarity with visual engagement.",
+          media: [
+            "images/golden-penny/independence-day.jpg",
+            "images/golden-penny/eid-fasts-to-feasts.jpg",
+            "videos/golden-penny/pasta-squeezeback.mp4",
+            "videos/golden-penny/pasta-squeezeback-short.mp4",
+            "images/golden-penny/eid-reason-to-share.jpg",
+            "images/golden-penny/valentine-semovita.jpg",
+            "images/golden-penny/foodcart-front.jpg",
+            "images/golden-penny/foodcart-side.jpg",
+            "images/golden-penny/btl-christmas-kitchen.jpg"
+          ]
+        }
       ]
     },
     {
@@ -439,22 +466,45 @@ const SITE = {
       media: ["videos/hollandia/one-pack.mp4", "videos/hollandia/allen-billboard.mp4", "videos/hollandia/jakande-billboard.mp4"]
     },
     {
-      title: "Ogilvy, Proactive Social",
-      discipline: "Art direction",
+      title: "Ogilvy",
+      discipline: ["Art direction", "Motion graphics"],
       image: "images/ogilvy/fathers-day-1.jpg",
-      headline: "They fit in differently.",
-      description: "Proactive social posts for Ogilvy Nigeria: an Autism Awareness Day post and a Father’s Day series, “To the men managing the toughest clients on Earth.”",
-      role: "Art director and copywriter",
-      objective: "Debunk the misconception that autism is an intellectual deficiency.",
-      insight: "Misconceptions label autism as intellectual deficiency. In truth, autistic thinking is not less. It is different, often equal or superior in pattern recognition, depth and honesty.",
-      direction: "Balanced adherence to brand guidelines with scroll-optimised layouts tailored for social platforms.",
-      concept: "The shape sorter is a metaphor for society: neurotypical figures pass through the matching mould, while the autistic figure creates their own.",
-      media: [
-        "images/ogilvy/autism-awareness.jpg",
-        "images/ogilvy/fathers-day-1.jpg",
-        "images/ogilvy/fathers-day-2.jpg",
-        "images/ogilvy/fathers-day-3.jpg",
-        "images/ogilvy/fathers-day-4.jpg"
+      headline: "Work for Ogilvy Nigeria.",
+      description: "Social posts and films for the Ogilvy group in Nigeria.",
+      projects: [
+        {
+          title: "Proactive Social",
+          discipline: "Art direction",
+          image: "images/ogilvy/fathers-day-1.jpg",
+          headline: "They fit in differently.",
+          description: "Proactive social posts for Ogilvy Nigeria: an Autism Awareness Day post and a Father’s Day series, “To the men managing the toughest clients on Earth.”",
+          role: "Art director and copywriter",
+          objective: "Debunk the misconception that autism is an intellectual deficiency.",
+          insight: "Misconceptions label autism as intellectual deficiency. In truth, autistic thinking is not less. It is different, often equal or superior in pattern recognition, depth and honesty.",
+          direction: "Balanced adherence to brand guidelines with scroll-optimised layouts tailored for social platforms.",
+          concept: "The shape sorter is a metaphor for society: neurotypical figures pass through the matching mould, while the autistic figure creates their own.",
+          media: [
+            "images/ogilvy/autism-awareness.jpg",
+            "images/ogilvy/fathers-day-1.jpg",
+            "images/ogilvy/fathers-day-2.jpg",
+            "images/ogilvy/fathers-day-3.jpg",
+            "images/ogilvy/fathers-day-4.jpg"
+          ]
+        },
+        {
+          title: "Films",
+          discipline: "Motion graphics",
+          image: "https://i.ytimg.com/vi/Es_wJTJUp2Y/maxresdefault.jpg",
+          headline: "Meet the people behind the work.",
+          description: "Films for the Ogilvy group in Nigeria: a leadership introduction film, plus a video series I co-edited and designed the intro for.",
+          role: "Motion designer (leadership film); co-video editor and intro designer (video series)",
+          media: [
+            "https://youtu.be/Es_wJTJUp2Y",
+            "videos/ogilvy/leadership.mp4",
+            "https://youtu.be/bIruIh3F5Yg",
+            "https://youtu.be/772g1Bhk5oo"
+          ]
+        }
       ]
     },
     {
@@ -490,20 +540,6 @@ const SITE = {
       role: "Motion designer",
       objective: "Entertain and educate the audience on the features of each product, seamlessly.",
       media: ["videos/daisy/film.mp4"]
-    },
-    {
-      title: "Ogilvy Group",
-      discipline: "Motion graphics",
-      image: "https://i.ytimg.com/vi/Es_wJTJUp2Y/maxresdefault.jpg",
-      headline: "Meet the people behind the work.",
-      description: "Films for the Ogilvy group in Nigeria: a leadership introduction film, plus a video series I co-edited and designed the intro for.",
-      role: "Motion designer (leadership film); co-video editor and intro designer (video series)",
-      media: [
-        "https://youtu.be/Es_wJTJUp2Y",
-        "videos/ogilvy/leadership.mp4",
-        "https://youtu.be/bIruIh3F5Yg",
-        "https://youtu.be/772g1Bhk5oo"
-      ]
     },
     {
       title: "Glo, Key Visuals (Proposal)",

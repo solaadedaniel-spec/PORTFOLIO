@@ -22,7 +22,17 @@
 
   // Each project gets a web address like #/project-title-one
   const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
-  SITE.work.forEach((item) => { item.slug = slug(item.title); });
+  // A project can hold sub-projects; each sub-project still gets its own page.
+  const allItems = [];
+  SITE.work.forEach((item) => {
+    item.slug = slug(item.title);
+    allItems.push(item);
+    (item.projects || []).forEach((sub) => {
+      sub.parent = item;
+      sub.slug = slug(item.title + " " + sub.title);
+      allItems.push(sub);
+    });
+  });
   const isVideo = (src) => /\.(mp4|webm|mov)(\?|$)/i.test(src);
   // Turns a YouTube or Vimeo link into an embeddable player address (or null).
   const embedUrl = (src) => {
@@ -53,7 +63,7 @@
   // Small copies live in images/trail/; if one is missing, the full picture is used.
   const stage = document.getElementById("hero-stage");
   const isPicture = (src) => src && !/^https?:/.test(src) && /\.(jpe?g|png|webp)$/i.test(src);
-  const perProject = SITE.work.map((item) => [...new Set([item.image, ...(item.media || [])])].filter(isPicture));
+  const perProject = allItems.map((item) => [...new Set([item.image, ...(item.media || [])])].filter(isPicture));
   const pool = [];
   for (let i = 0; perProject.some((list) => list[i]); i++) {
     perProject.forEach((list) => { if (list[i]) pool.push(list[i]); }); // mix projects together
@@ -195,61 +205,63 @@
     filters.appendChild(b);
   });
 
+  function makeTile(item, i) {
+    const tile = document.createElement("a");
+    tile.className = "tile";
+    tile.href = "#/" + item.slug;
+    tile.style.setProperty("--i", i);
+
+    const img = document.createElement("img");
+    img.src = item.image;
+    img.alt = "";
+    img.loading = i < 4 ? "eager" : "lazy";
+    // YouTube covers: not every video has every size. YouTube answers a missing size with a
+    // tiny grey placeholder, so step down through the sizes until a real picture loads.
+    if (/i\.ytimg\.com/.test(item.image)) {
+      const sizes = ["maxresdefault", "hq720", "sddefault", "mqdefault"];
+      const nextSize = () => {
+        const k = sizes.findIndex((n) => img.src.includes(n));
+        if (k > -1 && k < sizes.length - 1) img.src = img.src.replace(sizes[k], sizes[k + 1]);
+      };
+      img.onerror = nextSize;
+      img.onload = () => { if (img.naturalWidth <= 120) nextSize(); };
+    }
+    tile.appendChild(img);
+
+    if (item.video && !reduceMotion) {
+      const v = document.createElement("video");
+      v.src = item.video;
+      v.muted = true;
+      v.loop = true;
+      v.playsInline = true;
+      v.preload = "none";
+      tile.appendChild(v);
+      tile.addEventListener("mouseenter", () => v.play().catch(() => {}));
+      tile.addEventListener("mouseleave", () => v.pause());
+    }
+
+    const label = document.createElement("span");
+    label.className = "tile__label";
+    const t = document.createElement("strong");
+    t.textContent = item.title;
+    const d = document.createElement("span");
+    d.textContent = cats(item).join(", ");
+    label.append(t, d);
+    tile.appendChild(label);
+    return tile;
+  }
+
   function renderWork(filter) {
     const visible = filter === "All" ? SITE.work : SITE.work.filter((item) => cats(item).includes(filter));
     grid.innerHTML = "";
-    visible.forEach((item, i) => {
-      const tile = document.createElement("a");
-      tile.className = "tile";
-      tile.href = "#/" + item.slug;
-      tile.style.setProperty("--i", i);
-
-      const img = document.createElement("img");
-      img.src = item.image;
-      img.alt = "";
-      img.loading = i < 4 ? "eager" : "lazy";
-      // YouTube covers: not every video has every size. YouTube answers a missing size with a
-      // tiny grey placeholder, so step down through the sizes until a real picture loads.
-      if (/i\.ytimg\.com/.test(item.image)) {
-        const sizes = ["maxresdefault", "hq720", "sddefault", "mqdefault"];
-        const nextSize = () => {
-          const k = sizes.findIndex((n) => img.src.includes(n));
-          if (k > -1 && k < sizes.length - 1) img.src = img.src.replace(sizes[k], sizes[k + 1]);
-        };
-        img.onerror = nextSize;
-        img.onload = () => { if (img.naturalWidth <= 120) nextSize(); };
-      }
-      tile.appendChild(img);
-
-      if (item.video && !reduceMotion) {
-        const v = document.createElement("video");
-        v.src = item.video;
-        v.muted = true;
-        v.loop = true;
-        v.playsInline = true;
-        v.preload = "none";
-        tile.appendChild(v);
-        tile.addEventListener("mouseenter", () => v.play().catch(() => {}));
-        tile.addEventListener("mouseleave", () => v.pause());
-      }
-
-      const label = document.createElement("span");
-      label.className = "tile__label";
-      const t = document.createElement("strong");
-      t.textContent = item.title;
-      const d = document.createElement("span");
-      d.textContent = cats(item).join(", ");
-      label.append(t, d);
-      tile.appendChild(label);
-      grid.appendChild(tile);
-    });
+    visible.forEach((item, i) => grid.appendChild(makeTile(item, i)));
     grid.classList.remove("is-shown");
     void grid.offsetWidth;
     grid.classList.add("is-shown");
   }
   /* ---------- Reel: featured films above the filters ---------- */
   const reelItems = (SITE.reel || [])
-    .map((t) => SITE.work.find((x) => x.title === t))
+    .map((t) => allItems.find((x) => x.title === t))
     .filter((item) => item && item.media && item.media.some((m) => embedUrl(m)));
   if (reelItems.length) {
     const reel = document.createElement("div");
@@ -346,9 +358,9 @@
   const pNext = document.getElementById("project-next");
 
   function showProject(item) {
-    const i = SITE.work.indexOf(item);
-    const next = SITE.work[(i + 1) % SITE.work.length];
-    pMeta.textContent = [item.title, ...cats(item)].join(", ");
+    const siblings = item.parent ? item.parent.projects : SITE.work;
+    const next = siblings[(siblings.indexOf(item) + 1) % siblings.length];
+    pMeta.textContent = [item.parent && item.parent.title, item.title, ...cats(item)].filter(Boolean).join(", ");
     pHeadline.textContent = item.headline || item.title;
     pDesc.textContent = item.description || "";
     pDesc.hidden = !item.description;
@@ -372,46 +384,54 @@
     });
     pBrief.hidden = !pBrief.children.length;
     pMedia.innerHTML = "";
-    const list = item.media && item.media.length ? item.media : [item.video || item.image];
-    list.forEach((src, n) => {
-      let el;
-      const embed = embedUrl(src);
-      if (embed) {
-        el = document.createElement("div");
-        const frame = document.createElement("iframe");
-        frame.src = embed;
-        frame.title = item.title;
-        frame.loading = n > 0 ? "lazy" : "eager";
-        frame.allow = "autoplay; fullscreen; picture-in-picture; encrypted-media";
-        frame.allowFullscreen = true;
-        el.appendChild(frame);
-      } else if (isVideo(src)) {
-        el = document.createElement("video");
-        el.src = src;
-        el.controls = true;
-        el.playsInline = true;
-        el.preload = "metadata";
-        if (n === 0 && item.image) el.poster = item.image;
-      } else {
-        el = document.createElement("img");
-        el.src = src;
-        el.alt = item.title;
-        if (n > 0) el.loading = "lazy";
-      }
-      el.className = "project__item reveal";
-      if (embed) el.classList.add("project__embed");
-      // The first item and YouTube/Vimeo films are full width; everything else sits in pairs.
-      if (n === 0 || embed) el.classList.add("is-wide");
-      pMedia.appendChild(el);
-      io.observe(el);
-    });
-    // A picture left without a partner (before a film or at the end) goes full width too.
-    let run = [];
-    [...pMedia.children, null].forEach((el) => {
-      if (el && !el.classList.contains("is-wide")) { run.push(el); return; }
-      if (run.length % 2 === 1) run[run.length - 1].classList.add("is-wide");
-      run = [];
-    });
+    if (item.projects) {
+      const wrap = document.createElement("div");
+      wrap.className = "work__grid is-shown";
+      wrap.style.gridColumn = "1 / -1";
+      item.projects.forEach((sub, n) => wrap.appendChild(makeTile(sub, n)));
+      pMedia.appendChild(wrap);
+    } else {
+      const list = item.media && item.media.length ? item.media : [item.video || item.image];
+      list.forEach((src, n) => {
+        let el;
+        const embed = embedUrl(src);
+        if (embed) {
+          el = document.createElement("div");
+          const frame = document.createElement("iframe");
+          frame.src = embed;
+          frame.title = item.title;
+          frame.loading = n > 0 ? "lazy" : "eager";
+          frame.allow = "autoplay; fullscreen; picture-in-picture; encrypted-media";
+          frame.allowFullscreen = true;
+          el.appendChild(frame);
+        } else if (isVideo(src)) {
+          el = document.createElement("video");
+          el.src = src;
+          el.controls = true;
+          el.playsInline = true;
+          el.preload = "metadata";
+          if (n === 0 && item.image) el.poster = item.image;
+        } else {
+          el = document.createElement("img");
+          el.src = src;
+          el.alt = item.title;
+          if (n > 0) el.loading = "lazy";
+        }
+        el.className = "project__item reveal";
+        if (embed) el.classList.add("project__embed");
+        // The first item and YouTube/Vimeo films are full width; everything else sits in pairs.
+        if (n === 0 || embed) el.classList.add("is-wide");
+        pMedia.appendChild(el);
+        io.observe(el);
+      });
+      // A picture left without a partner (before a film or at the end) goes full width too.
+      let run = [];
+      [...pMedia.children, null].forEach((el) => {
+        if (el && !el.classList.contains("is-wide")) { run.push(el); return; }
+        if (run.length % 2 === 1) run[run.length - 1].classList.add("is-wide");
+        run = [];
+      });
+    }
     pNext.href = "#/" + next.slug;
     pNext.textContent = next.title;
     document.title = item.title + " | " + SITE.name;
@@ -436,7 +456,7 @@
   function route() {
     const hash = decodeURIComponent(location.hash.slice(1));
     if (hash.startsWith("/")) {
-      const item = SITE.work.find((x) => x.slug === hash.slice(1));
+      const item = allItems.find((x) => x.slug === hash.slice(1));
       if (item) return showProject(item);
     }
     showHome(hash);
