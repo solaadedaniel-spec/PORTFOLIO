@@ -123,6 +123,15 @@ const SITE = {
       media: ["https://youtu.be/HUwlKbKBORs"]
     },
     {
+      title: "Casalink, Operate Explainer",
+      discipline: "Motion graphics",
+      image: "https://i.ytimg.com/vi/LSz7gBBiQNU/maxresdefault.jpg",
+      headline: "How Casalink operates.",
+      description: "An animated explainer for Casalink, a SaaS platform, showing how the product works day to day.",
+      role: "Motion designer",
+      media: ["https://youtu.be/LSz7gBBiQNU"]
+    },
+    {
       title: "Casalink, Overview Explainer",
       discipline: "Motion graphics",
       image: "https://i.ytimg.com/vi/vMduGRTuWLw/maxresdefault.jpg",
