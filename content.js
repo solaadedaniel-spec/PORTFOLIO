@@ -262,6 +262,15 @@ const SITE = {
       ]
     },
     {
+      title: "Delana Reigns, Fall Black Friday",
+      discipline: "Photography",
+      image: "images/delana/fall-black-friday/sky2.jpg",
+      headline: "Fall Black Friday.",
+      description: "Fall Black Friday campaign for Delana Reigns.",
+      role: "Photographer and editor",
+      media: ["images/delana/fall-black-friday/sky2.jpg"]
+    },
+    {
       title: "Delana Cross Cheetah, 2025",
       discipline: "Photography",
       image: "images/delana/cheetah-standing.jpg",
