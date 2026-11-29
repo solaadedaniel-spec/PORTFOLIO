@@ -282,11 +282,12 @@ const SITE = {
     {
       title: "Delana Reigns, Fall Black Friday",
       discipline: "Photography",
-      image: "images/delana/fall-black-friday/sky2.jpg",
+      image: "images/delana/fall-black-friday/cover.jpg",
       headline: "Fall Black Friday.",
       description: "Fall Black Friday campaign for Delana Reigns.",
       role: "Photographer and editor",
       media: [
+        "images/delana/fall-black-friday/cover.jpg",
         "images/delana/fall-black-friday/sky2.jpg",
         "images/delana/fall-black-friday/03.jpg",
         "images/delana/fall-black-friday/04.jpg",
