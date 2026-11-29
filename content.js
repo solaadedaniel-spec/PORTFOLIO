@@ -68,7 +68,7 @@ const SITE = {
   ],
 
   // Featured films shown above the filters. Use the exact titles from the work list below.
-  reel: ["Don’t Hang Up", "To Love Is To Die", "Baru, Age of Bronze", "TVS, 5 Million Customers"],
+  reel: ["Small Man, Trailer", "To Love Is To Die", "Baru, Age of Bronze", "TVS, 5 Million Customers"],
 
   /* ---------- SELECTED WORK ----------
      Each project is a tile in the grid. Clicking it opens its own page.
@@ -95,6 +95,14 @@ const SITE = {
      Add a project by copying a whole { ... }, block. Delete one the same way. */
   work: [
 
+    {
+      title: "Small Man, Trailer",
+      discipline: "AI",
+      image: "https://i.ytimg.com/vi/MYxFih0HgW8/hqdefault.jpg",
+      headline: "Small Man.",
+      description: "Trailer for Small Man.",
+      media: ["https://youtu.be/MYxFih0HgW8"]
+    },
     {
       title: "Don’t Hang Up",
       discipline: "AI",
