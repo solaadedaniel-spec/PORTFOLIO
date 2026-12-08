@@ -19,11 +19,11 @@ const SITE = {
 
   /* ---------- INTRO (top of the page) ---------- */
   name: "Sola",
-  role: "AI video editor and art director",
+  role: "Art director",
   welcome: "Welcome",
 
   // The big sentence at the top reads: name + statement + rotating word.
-  statement: "is an AI video editor and art director shaping brands across",
+  statement: "is an art director shaping brands across",
   tagline: "Nothing much, just real good stuff.",
 
   // The last word of the big sentence rotates through these.
