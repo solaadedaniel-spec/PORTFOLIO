@@ -205,7 +205,8 @@ const SITE = {
         "https://youtu.be/bjxGW4YY4fY",
         "https://youtu.be/zvv6ILDx70o",
         "https://youtu.be/Nlq1NlgUYmk",
-        "https://youtu.be/e7LvQQz9ZwM"
+        "https://youtu.be/e7LvQQz9ZwM",
+        "https://youtube.com/shorts/jUTh_HLKlrc"
       ]
     },
     {
