@@ -187,6 +187,14 @@ const SITE = {
               headline: "Amara is on leave, episode 2.",
               description: "Episode 2 of Amara Is On Leave, a content series for Casalink.",
               media: ["https://youtube.com/shorts/CuOJChSzIbc"]
+            },
+            {
+              title: "Episode 3",
+              discipline: "Motion graphics",
+              image: "https://i.ytimg.com/vi/RUEVYcLjyj0/maxresdefault.jpg",
+              headline: "Amara is on leave, episode 3.",
+              description: "Episode 3 of Amara Is On Leave, a content series for Casalink.",
+              media: ["https://youtube.com/shorts/RUEVYcLjyj0"]
             }
           ]
         }
