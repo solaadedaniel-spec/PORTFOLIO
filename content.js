@@ -167,7 +167,7 @@ const SITE = {
         },
         {
           title: "Amara Is On Leave",
-          discipline: "Motion graphics",
+          discipline: ["AI", "Advertising", "Art direction"],
           image: "https://i.ytimg.com/vi/F53tzLtGDBY/maxresdefault.jpg",
           headline: "Amara is on leave.",
           description: "Episodes of Amara Is On Leave, a content series for Casalink.",
