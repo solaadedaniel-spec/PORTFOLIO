@@ -24,15 +24,13 @@
   const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
   // A project can hold sub-projects; each sub-project still gets its own page.
   const allItems = [];
-  SITE.work.forEach((item) => {
-    item.slug = slug(item.title);
+  const addItems = (list, parent) => list.forEach((item) => {
+    item.parent = parent;
+    item.slug = slug(parent ? parent.slug + " " + item.title : item.title);
     allItems.push(item);
-    (item.projects || []).forEach((sub) => {
-      sub.parent = item;
-      sub.slug = slug(item.title + " " + sub.title);
-      allItems.push(sub);
-    });
+    if (item.projects) addItems(item.projects, item);
   });
+  addItems(SITE.work, null);
   const isVideo = (src) => /\.(mp4|webm|mov)(\?|$)/i.test(src);
   // Turns a YouTube or Vimeo link into an embeddable player address (or null).
   const embedUrl = (src) => {

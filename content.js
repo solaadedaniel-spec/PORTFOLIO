@@ -126,51 +126,69 @@ const SITE = {
       title: "Casalink",
       discipline: "Motion graphics",
       image: "https://i.ytimg.com/vi/vMduGRTuWLw/maxresdefault.jpg",
-      headline: "Explainers for Casalink.",
-      description: "Animated explainer films for Casalink, a SaaS platform: an overview, how the product operates, and how teams manage their work.",
+      headline: "Casalink.",
+      description: "Explainer films and a content series for Casalink, a SaaS platform.",
       projects: [
         {
-          title: "Overview Explainer",
+          title: "Explainers",
           discipline: "Motion graphics",
           image: "https://i.ytimg.com/vi/vMduGRTuWLw/maxresdefault.jpg",
-          headline: "Meet Casalink.",
-          description: "An animated overview explainer for Casalink, a SaaS platform, showing what the product does and who it is for.",
-          role: "Motion designer",
-          media: ["https://youtu.be/vMduGRTuWLw"]
+          headline: "Explainers for Casalink.",
+          description: "Animated explainer films for Casalink, a SaaS platform: an overview, how the product operates, and how teams manage their work.",
+          projects: [
+            {
+              title: "Overview Explainer",
+              discipline: "Motion graphics",
+              image: "https://i.ytimg.com/vi/vMduGRTuWLw/maxresdefault.jpg",
+              headline: "Meet Casalink.",
+              description: "An animated overview explainer for Casalink, a SaaS platform, showing what the product does and who it is for.",
+              role: "Motion designer",
+              media: ["https://youtu.be/vMduGRTuWLw"]
+            },
+            {
+              title: "Operate Explainer",
+              discipline: "Motion graphics",
+              image: "https://i.ytimg.com/vi/LSz7gBBiQNU/maxresdefault.jpg",
+              headline: "How Casalink operates.",
+              description: "An animated explainer for Casalink, a SaaS platform, showing how the product works day to day.",
+              role: "Motion designer",
+              media: ["https://youtu.be/LSz7gBBiQNU"]
+            },
+            {
+              title: "Manage Explainer",
+              discipline: "Motion graphics",
+              image: "https://i.ytimg.com/vi/B0-H0ixV1gk/maxresdefault.jpg",
+              headline: "How Casalink helps you manage.",
+              description: "An animated explainer for Casalink, a SaaS platform, showing how the product helps teams manage their work.",
+              role: "Motion designer",
+              media: ["https://youtu.be/B0-H0ixV1gk"]
+            }
+          ]
         },
         {
-          title: "Operate Explainer",
-          discipline: "Motion graphics",
-          image: "https://i.ytimg.com/vi/LSz7gBBiQNU/maxresdefault.jpg",
-          headline: "How Casalink operates.",
-          description: "An animated explainer for Casalink, a SaaS platform, showing how the product works day to day.",
-          role: "Motion designer",
-          media: ["https://youtu.be/LSz7gBBiQNU"]
-        },
-        {
-          title: "Manage Explainer",
-          discipline: "Motion graphics",
-          image: "https://i.ytimg.com/vi/B0-H0ixV1gk/maxresdefault.jpg",
-          headline: "How Casalink helps you manage.",
-          description: "An animated explainer for Casalink, a SaaS platform, showing how the product helps teams manage their work.",
-          role: "Motion designer",
-          media: ["https://youtu.be/B0-H0ixV1gk"]
-        },
-        {
-          title: "Amara Is On Leave, Episode 1",
+          title: "Amara Is On Leave",
           discipline: "Motion graphics",
           image: "https://i.ytimg.com/vi/F53tzLtGDBY/maxresdefault.jpg",
           headline: "Amara is on leave.",
-          description: "Episode 1 of Amara Is On Leave, a content series for Casalink.",
-          media: ["https://youtube.com/shorts/F53tzLtGDBY"]
-        },
-        {
-          title: "Amara Is On Leave, Episode 2",
-          discipline: "Motion graphics",
-          image: "https://i.ytimg.com/vi/CuOJChSzIbc/maxresdefault.jpg",
-          headline: "Amara is on leave, episode 2.",
-          description: "Episode 2 of Amara Is On Leave, a content series for Casalink.",
-          media: ["https://youtube.com/shorts/CuOJChSzIbc"]
+          description: "Episodes of Amara Is On Leave, a content series for Casalink.",
+          projects: [
+            {
+              title: "Episode 1",
+              discipline: "Motion graphics",
+              image: "https://i.ytimg.com/vi/F53tzLtGDBY/maxresdefault.jpg",
+              headline: "Amara is on leave.",
+              description: "Episode 1 of Amara Is On Leave, a content series for Casalink.",
+              media: ["https://youtube.com/shorts/F53tzLtGDBY"]
+            },
+            {
+              title: "Episode 2",
+              discipline: "Motion graphics",
+              image: "https://i.ytimg.com/vi/CuOJChSzIbc/maxresdefault.jpg",
+              headline: "Amara is on leave, episode 2.",
+              description: "Episode 2 of Amara Is On Leave, a content series for Casalink.",
+              media: ["https://youtube.com/shorts/CuOJChSzIbc"]
+            }
+          ]
         }
       ]
     },
