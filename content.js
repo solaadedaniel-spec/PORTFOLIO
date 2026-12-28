@@ -155,6 +155,14 @@ const SITE = {
           description: "An animated explainer for Casalink, a SaaS platform, showing how the product helps teams manage their work.",
           role: "Motion designer",
           media: ["https://youtu.be/B0-H0ixV1gk"]
+        },
+        {
+          title: "Amara Is On Leave, Episode 1",
+          discipline: "Motion graphics",
+          image: "https://i.ytimg.com/vi/F53tzLtGDBY/maxresdefault.jpg",
+          headline: "Amara is on leave.",
+          description: "Episode 1 of Amara Is On Leave, a content series for Casalink.",
+          media: ["https://youtube.com/shorts/F53tzLtGDBY"]
         }
       ]
     },
